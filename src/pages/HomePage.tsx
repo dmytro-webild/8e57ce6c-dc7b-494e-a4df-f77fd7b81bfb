@@ -1,9 +1,9 @@
 import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
 import AboutSection from './HomePage/sections/About';
-import Communities Section from './HomePage/sections/Communities ';
+import ProofSection from './HomePage/sections/Proof';
 import FaqSection from './HomePage/sections/Faq';
-import Apply NowSection from './HomePage/sections/Apply Now';
+import ContactSection from './HomePage/sections/Contact';
 
 import TrustSection from './HomePage/sections/Trust';
 import ComparisonSection from './HomePage/sections/Comparison';
@@ -17,9 +17,9 @@ export default function HomePage(): React.JSX.Element {
       <AboutSection />
       <ComparisonSection />
       <InspectionSection />
-      <Communities Section />
+      <ProofSection />
       <FaqSection />
-      <Apply NowSection />
+      <ContactSection />
     </>
   );
 }
