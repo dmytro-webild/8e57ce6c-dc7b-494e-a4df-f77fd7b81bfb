@@ -19,7 +19,7 @@ export default function FaqSection(): React.JSX.Element {
               answer: "It is our proprietary checklist covering every inch of your exterior to ensure zero oversight.",
             },
             {
-              question: "What if my home isn't perfectly maintained?",
+              question: "What if Florida weather makes my home dirty between scheduled visits?",
               answer: "We guarantee our work. If it drops below standard, we restore it at no cost.",
             },
             {
