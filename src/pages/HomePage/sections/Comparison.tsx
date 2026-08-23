@@ -47,7 +47,7 @@ export default function ComparisonSection() {
             </h3>
             <div className="space-y-6">
               {[
-                "Untrained & unreliable staff",
+                "No defined process for training, inspection, and quality control",
                 "Reactive cleaning",
                 "They clean your home, collect payment, & leave",
                 "Hope every area was cleaned properly",
