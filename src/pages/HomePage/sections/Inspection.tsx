@@ -6,18 +6,18 @@ export default function InspectionSection() {
   const stages = [
     {
       number: "01",
-      title: "Inspect & Score",
-      copy: "We check 32 areas across your property and record what needs attention."
+      title: "Home Care Plan",
+      copy: "Before the first service, you set the standard for each area and we provide the right cleaning method and schedule to keep it there year-round"
     },
     {
       number: "02",
       title: "Restore to the Standard",
-      copy: "We use our 32-point cleaning process to restore each point on the inspection and prevent future build up."
+      copy: "We then complete a restoration cleaning, from mineral buildup, iron deposits, and completing a full exterior clean."
     },
     {
       number: "03",
-      title: "Verify the Results",
-      copy: "We complete a final inspection and bring each serviceable area as close to 100% as its condition allows."
+      title: "Proactive Care",
+      copy: "Once the home is to the set standard we schedule cleanings to keep it there. Instead of doing large cleanings, we clean each area at the appropriate time with the right cleaning methods."
     }
   ];
 
@@ -35,10 +35,10 @@ export default function InspectionSection() {
           {/* Header / Intro */}
           <ScrollReveal variant="slide-up" className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
             <span className="text-xs md:text-sm font-semibold tracking-wider text-[#bf9945] uppercase block mb-3">
-              The 32-Point Unrelenting Standard™
+              The 32-Point Unrelenting Standard
             </span>
             <h2 className="text-3xl md:text-5xl font-semibold text-[#f1ece4] leading-[1.18] tracking-tight text-balance mb-5">
-              A Clear Standard for Keeping Your Home at Its Best.
+              Our Process
             </h2>
             <p className="text-base md:text-lg text-[#f1ece4]/80 leading-relaxed text-balance">
               Before every service, we inspect and score 32 areas of your home’s exterior. What we find creates the cleaning plan. After the work is complete, we inspect the same areas again to verify the results.
