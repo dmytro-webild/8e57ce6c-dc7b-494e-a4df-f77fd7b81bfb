@@ -55,7 +55,7 @@ export default function AboutSection() {
                       Hassle Free
                     </h3>
                     <p className="text-sm md:text-base text-foreground/70 mt-0.5">
-                      From vetted & certified staff to scheduling done for you, we make it as easy as possible
+                      From vetted & certified staff, scheduling done for you, and a Home Care Record our goal is to make it effortless
                     </p>
                   </div>
                 </div>
