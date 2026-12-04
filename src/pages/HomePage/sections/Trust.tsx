@@ -1,13 +1,8 @@
 import React from 'react';
-import { UserCheck, MapPin, ShieldCheck, CalendarCheck } from 'lucide-react';
+import { MapPin, ShieldCheck, CalendarCheck } from 'lucide-react';
 
 export default function TrustSection(): React.JSX.Element {
   const trustPoints = [
-    {
-      icon: UserCheck,
-      title: 'Your Standard',
-      description: 'Direct care & accountability from the founder',
-    },
     {
       icon: MapPin,
       title: 'Cleaning Method',
@@ -28,7 +23,7 @@ export default function TrustSection(): React.JSX.Element {
   return (
     <section data-webild-section="trust" id="trust" className="w-full bg-background border-y border-foreground/10 py-6 md:py-8 relative z-10">
       <div className="w-content-width mx-auto">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 items-center">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-center">
           {trustPoints.map((point, index) => {
             const Icon = point.icon;
             return (
