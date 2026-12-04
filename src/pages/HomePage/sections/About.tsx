@@ -38,10 +38,10 @@ export default function AboutSection() {
                   </div>
                   <div>
                     <h3 className="text-base md:text-lg font-semibold text-foreground">
-                      Always Guest-Ready
+                      Surface Specefic Cleaning
                     </h3>
                     <p className="text-sm md:text-base text-foreground/70 mt-0.5">
-                      Proactive maintenance schedules keep your property looking its best year-round
+                      Our exclusive cleaning method extends material lifespan by up to 50%
                     </p>
                   </div>
                 </div>
