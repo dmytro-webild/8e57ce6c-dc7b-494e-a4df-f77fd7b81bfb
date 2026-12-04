@@ -16,7 +16,7 @@ export default function FaqSection(): React.JSX.Element {
           items={[
             {
               question: "What is a free Home Care Plan?",
-              answer: "It is our proprietary checklist covering every inch of your exterior to ensure zero oversight.",
+              answer: "With a Free Home Care Plan you set the standard for each area and we give you the right cleaning method and schedule to keep it there",
             },
             {
               question: "What if Florida weather makes my home dirty between scheduled visits?",
