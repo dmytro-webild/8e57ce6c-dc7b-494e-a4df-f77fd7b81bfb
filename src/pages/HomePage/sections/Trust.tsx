@@ -1,20 +1,20 @@
 import React from 'react';
-import { MapPin, ShieldCheck, CalendarCheck } from 'lucide-react';
+import { Sparkles, CalendarCheck, UserCheck } from 'lucide-react';
 
 export default function TrustSection(): React.JSX.Element {
   const trustPoints = [
     {
-      icon: MapPin,
+      icon: Sparkles,
       title: 'Cleaning Method',
       description: 'Surface-specefic cleaning extends material lifespan by up to 50%',
     },
     {
-      icon: ShieldCheck,
+      icon: CalendarCheck,
       title: 'Schedule',
       description: 'proactive treatments to keep your home looking its best',
     },
     {
-      icon: CalendarCheck,
+      icon: UserCheck,
       title: 'Experience',
       description: 'A single point of contact for all of your exterior needs',
     },
