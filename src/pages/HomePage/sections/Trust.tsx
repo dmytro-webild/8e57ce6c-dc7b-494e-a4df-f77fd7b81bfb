@@ -11,7 +11,7 @@ export default function TrustSection(): React.JSX.Element {
     {
       icon: ShieldCheck,
       title: 'Schedule',
-      description: 'proactive treatments to keep the home looking its best',
+      description: 'proactive treatments to keep your home looking its best',
     },
     {
       icon: CalendarCheck,
