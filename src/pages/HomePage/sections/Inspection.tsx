@@ -21,13 +21,6 @@ export default function InspectionSection() {
     }
   ];
 
-  const scopeAreas = [
-    "Roof & Roofline",
-    "Home Exterior",
-    "Entryways & Hardscapes",
-    "Outdoor Living & Property Features"
-  ];
-
   return (
     <div data-webild-section="inspection" data-section="inspection" id="inspection">
       <section aria-label="32-Point Unrelenting Standard" className="py-16 md:py-24 bg-[#02066f] text-[#f1ece4] overflow-hidden">
@@ -73,37 +66,6 @@ export default function InspectionSection() {
                     <p className="text-sm text-[#f1ece4]/75 leading-relaxed max-w-xs">
                       {stage.copy}
                     </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </ScrollReveal>
-
-          {/* Scope Row */}
-          <ScrollReveal variant="slide-up" delay={0.15} className="mb-16 md:mb-20">
-            <div className="max-w-5xl mx-auto py-6 px-4 border-y border-[#bf9945]/20">
-              <h3 className="text-center text-xs md:text-sm font-semibold uppercase tracking-widest text-[#bf9945] mb-4">
-                Inspection Categories
-              </h3>
-              {/* Desktop Horizontal Row with Dividers */}
-              <div className="hidden md:flex items-center justify-between text-center gap-2">
-                {scopeAreas.map((area, idx) => (
-                  <React.Fragment key={idx}>
-                    <div className="flex-1 bg-[#f1ece4] text-[#02066f] border border-[#bf9945]/50 rounded-lg px-4 py-3 text-xs lg:text-sm font-semibold tracking-wide shadow-sm text-center flex items-center justify-center">
-                      {area}
-                    </div>
-                    {idx !== scopeAreas.length - 1 && (
-                      <span className="h-6 w-[1px] bg-[#bf9945]/40 shrink-0 mx-2" aria-hidden="true" />
-                    )}
-                  </React.Fragment>
-                ))}
-              </div>
-
-              {/* Mobile 2-Column Grid */}
-              <div className="grid md:hidden grid-cols-2 gap-3 text-center">
-                {scopeAreas.map((area, idx) => (
-                  <div key={idx} className="bg-[#f1ece4] text-[#02066f] border border-[#bf9945]/50 rounded-lg p-3 text-xs font-semibold flex items-center justify-center">
-                    {area}
                   </div>
                 ))}
               </div>
