@@ -98,7 +98,7 @@ export default function AboutSection() {
             >
               <div className="relative aspect-[4/3] lg:aspect-[4/5] w-full rounded-lg overflow-hidden bg-card">
                 <img
-                  src="https://storage.googleapis.com/webild/users/user_3HGof9QZxBPIQg7h8T53jziZ9o1/uploaded-1785937528591-z3og8050.png"
+                  src="https://storage.googleapis.com/webild/users/user_3HGof9QZxBPIQg7h8T53jziZ9o1/uploaded-1796345389222-1t3xv02f.png"
                   alt="Pristine South Florida luxury home exterior"
                   className="w-full h-full object-cover object-center"
                   loading="lazy"
