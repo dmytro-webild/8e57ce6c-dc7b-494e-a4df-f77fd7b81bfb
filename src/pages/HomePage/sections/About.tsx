@@ -55,7 +55,7 @@ export default function AboutSection() {
                       Hassle Free
                     </h3>
                     <p className="text-sm md:text-base text-foreground/70 mt-0.5">
-                      From vetted & certified staff, scheduling done for you, and a Home Care Record our goal is to make it effortless
+                      From personalized updates, communication, and a 'Home Care Record 'our goal is an effortless experience
                     </p>
                   </div>
                 </div>
@@ -66,10 +66,10 @@ export default function AboutSection() {
                   </div>
                   <div>
                     <h3 className="text-base md:text-lg font-semibold text-foreground">
-                      Consistent 32-Point Care
+                      Your Home Stays Looking its Best, Guaranteed
                     </h3>
                     <p className="text-sm md:text-base text-foreground/70 mt-0.5">
-                      Every visit follows our rigorous 32-point inspection and cleaning protocol for unrelenting quality.
+                      If your home drops below the agreed standard we clean it at no cost
                     </p>
                   </div>
                 </div>
