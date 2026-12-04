@@ -30,7 +30,7 @@ export default function HeroSection(): React.JSX.Element {
         />
 
         <TextAnimation
-          text="We keep exterior cleaning off your to-do list and off your mind with scheduled services, 32-point exterior inspections, and a white-glove customer experience"
+          text="We keep exterior cleaning off your to-do list with scheduled services and surface-specific cleaning to extend material lifespan by up to 50% "
           variant="slide-up"
           gradientText={false}
           tag="p"
