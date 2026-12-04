@@ -6,7 +6,7 @@ export default function TrustSection(): React.JSX.Element {
     {
       icon: MapPin,
       title: 'Cleaning Method',
-      description: 'Extends material lifespan bu up to 50%',
+      description: 'Surface-specefic cleaning extends material lifespan by up to 50%',
     },
     {
       icon: ShieldCheck,
