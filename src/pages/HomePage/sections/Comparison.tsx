@@ -2,27 +2,26 @@ import React from 'react';
 import { X, Check, ArrowRight } from 'lucide-react';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 
+const oldWayItems = [
+  "No defined process for training, inspection, and quality control",
+  "Reactive cleaning",
+  "They clean your home, collect payment, & leave",
+  "Hope every area was cleaned properly",
+  "High Pressure Everywhere",
+  "No record or history of past service details"
+];
+
+const misterExteriorsItems = [
+  "Certified, vetted, insured, & trained on our 32-point standard",
+  "Proactive exterior cleaning so curb appeal never slips",
+  "Complete restoration and preventive treatment; we leave everything better than we found it, and an optional walkthrough",
+  "Specializing in softwashing and using only pressure when necessary and pre-inspection + post-inspection",
+  "Specializing in softwashing and using only pressure when necessary",
+  "Dedicated point of contact with the founder",
+  "'Exterior Health Record' tracks completed services, conditions, and areas that may need attention"
+];
+
 export default function ComparisonSection() {
-  const oldWayItems = [
-    "Untrained & unreliable staff",
-    "Reactive cleaning",
-    "They clean your home, collect payment, & leave",
-    "Hope every area was cleaned properly",
-    "High Pressure Everywhere",
-    "Inconsistent communication and unknown staff",
-    "No record or history of past service details"
-  ];
-
-  const misterExteriorsItems = [
-    "Certified, vetted, insured, & trained on our 32-point standard",
-    "Proactive exterior cleaning so curb appeal never slips",
-    "Complete restoration and preventive treatment; we leave everything better than we found it, and an optional walkthrough",
-    "Specializing in softwashing and using only pressure when necessary and pre-inspection + post-inspection",
-    "Specializing in softwashing and using only pressure when necessary",
-    "Dedicated point of contact with the founder",
-    "'Exterior Health Record' tracks completed services, conditions, and areas that may need attention"
-  ];
-
   return (
     <div data-webild-section="comparison" data-section="comparison" id="comparison">
   <section aria-label="Old Way vs Mister Exteriors" className="py-16 md:py-24 bg-background overflow-hidden">
@@ -46,15 +45,7 @@ export default function ComparisonSection() {
               The Old Way
             </h3>
             <div className="space-y-6">
-              {[
-                "No defined process for training, inspection, and quality control",
-                "Reactive cleaning",
-                "They clean your home, collect payment, & leave",
-                "Hope every area was cleaned properly",
-                "High Pressure Everywhere",
-                "Inconsistent communication and unknown staff",
-                "No record or history of past service details"
-              ].map((item, idx) => (
+              {oldWayItems.map((item, idx) => (
                 <div key={idx} className="flex items-center gap-3.5 py-1">
                   <div className="shrink-0 size-6 rounded-full bg-foreground/5 flex items-center justify-center text-foreground/40">
                     <X className="size-3.5" strokeWidth={2} />
@@ -78,15 +69,7 @@ export default function ComparisonSection() {
               Mister Exteriors
             </h3>
             <div className="space-y-6">
-              {[
-                "Certified, vetted, insured, & trained on our 32-point standard",
-                "Proactive exterior cleaning so curb appeal never slips",
-                "Complete restoration and preventive treatment; we leave everything better than we found it, and an optional walkthrough",
-                "Specializing in softwashing and using only pressure when necessary and pre-inspection + post-inspection",
-                "Specializing in softwashing and using only pressure when necessary",
-                "Dedicated point of contact with the founder",
-                "'Exterior Health Record' tracks completed services, conditions, and areas that may need attention"
-              ].map((item, idx) => (
+              {misterExteriorsItems.map((item, idx) => (
                 <div key={idx} className="flex items-center gap-3.5 py-1">
                   <div className="shrink-0 size-6 rounded-full bg-accent/10 flex items-center justify-center text-accent">
                     <Check className="size-3.5" strokeWidth={2.5} />
