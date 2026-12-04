@@ -27,7 +27,7 @@ export default function FaqSection(): React.JSX.Element {
               answer: "Simply apply through the site. We review applications for compatibility with our service standard.",
             },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/luxury-travel-full-shot-woman_23-2149204471.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3HGof9QZxBPIQg7h8T53jziZ9o1/uploaded-1796345440052-ywujsrfe.png"
           textAnimation="slide-up"
         />
         </SectionErrorBoundary>
