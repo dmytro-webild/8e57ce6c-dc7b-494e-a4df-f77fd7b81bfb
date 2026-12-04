@@ -5,23 +5,23 @@ export default function TrustSection(): React.JSX.Element {
   const trustPoints = [
     {
       icon: UserCheck,
-      title: 'Concierge Service',
+      title: 'Your Standard',
       description: 'Direct care & accountability from the founder',
     },
     {
       icon: MapPin,
-      title: 'Serving East Broward',
-      description: 'Exclusive to coastal luxury homes',
+      title: 'Cleaning Method',
+      description: 'Extends material lifespan bu up to 50%',
     },
     {
       icon: ShieldCheck,
-      title: '32-Point Cleaning Process',
-      description: 'Paired with our 32-point inspection before & after',
+      title: 'Schedule',
+      description: 'proactive treatments to keep the home looking its best',
     },
     {
       icon: CalendarCheck,
-      title: 'Hassle-Free Scheduled Care',
-      description: 'Year-round proactive maintenance',
+      title: 'Experience',
+      description: 'A single point of contact for all of your exterior needs',
     },
   ];
 
