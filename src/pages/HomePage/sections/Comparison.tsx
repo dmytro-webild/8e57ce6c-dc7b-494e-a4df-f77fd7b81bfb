@@ -90,10 +90,10 @@ export default function ComparisonSection() {
           href="https://app.youform.com/forms/conyhf2h"
           target="_blank"
           rel="noopener noreferrer"
-          className="primary-button text-primary-cta-text inline-flex items-center justify-center gap-2 px-8 py-3.5 text-base font-semibold rounded-lg shadow-md hover:shadow-lg transition-all hover:opacity-95 group"
+          className="primary-button text-primary-cta-text inline-flex items-center justify-center text-center gap-2 px-8 py-3.5 text-base font-semibold rounded-lg shadow-md hover:shadow-lg transition-all hover:opacity-95 group"
         >
-          <span>Get a complimentary exterior inspection</span>
-          <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+          <span className="text-center">Get a complimentary exterior inspection</span>
+          <ArrowRight className="size-4 transition-transform group-hover:translate-x-1 shrink-0" />
         </a>
       </ScrollReveal>
     </div>
