@@ -1,13 +1,13 @@
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Sparkles, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from '@/components/ui/ScrollReveal';
 
-export default function InspectionSection() {
+export default function InspectionSection(): React.JSX.Element {
   const stages = [
     {
       number: "01",
       title: "Home Care Plan",
-      copy: "Before the first service, you set the standard for each area and we provide the right cleaning method and schedule to keep it there year-round"
+      copy: "Before the first service, you set the standard for each area and we provide the right cleaning method and schedule to keep it there year-round."
     },
     {
       number: "02",
@@ -23,66 +23,75 @@ export default function InspectionSection() {
 
   return (
     <div data-webild-section="inspection" data-section="inspection" id="inspection">
-      <section aria-label="32-Point Unrelenting Standard" className="py-16 md:py-24 bg-[#02066f] text-[#f1ece4] overflow-hidden">
-        <div className="w-content-width mx-auto">
-          {/* Header / Intro */}
-          <ScrollReveal variant="slide-up" className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
-            <span className="text-xs md:text-sm font-semibold tracking-wider text-[#bf9945] uppercase block mb-3">
-              The 32-Point Unrelenting Standard
-            </span>
-            <h2 className="text-3xl md:text-5xl font-semibold text-[#f1ece4] leading-[1.18] tracking-tight text-balance mb-5">
+      <section aria-label="Our Process" className="py-20 md:py-28 bg-[#02066f] text-[#f1ece4] overflow-hidden relative">
+        {/* Subtle background glow effects */}
+        <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#bf9945]/10 blur-[140px] rounded-full pointer-events-none" />
+        <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#bf9945]/5 blur-[100px] rounded-full pointer-events-none" />
+
+        <div className="w-content-width mx-auto relative z-10">
+          {/* Header */}
+          <ScrollReveal variant="slide-up" className="text-center max-w-3xl mx-auto mb-16">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#bf9945]/10 border border-[#bf9945]/30 text-xs md:text-sm font-semibold tracking-wider text-[#bf9945] uppercase mb-4">
+              <Sparkles className="w-3.5 h-3.5 text-[#bf9945]" />
+              <span>Effortless Maintenance</span>
+            </div>
+            
+            <h2 className="text-3xl md:text-5xl font-semibold text-[#f1ece4] leading-[1.18] tracking-tight text-balance">
               Our Process
             </h2>
-            <p className="text-base md:text-lg text-[#f1ece4]/80 leading-relaxed text-balance">
-              Before every service, we inspect and score 32 areas of your home’s exterior. What we find creates the cleaning plan. After the work is complete, we inspect the same areas again to verify the results.
+            <p className="text-base md:text-lg text-[#f1ece4]/80 max-w-xl mx-auto mt-4 font-normal leading-relaxed">
+              Three simple steps to keep your home’s exterior looking pristine all year long.
             </p>
           </ScrollReveal>
 
-          {/* Three-Stage Process */}
-          <ScrollReveal variant="fade-blur" delay={0.1} className="mb-16 md:mb-20">
-            <div className="relative max-w-5xl mx-auto">
-              {/* Connecting Gold Line for Desktop */}
-              <div 
-                className="hidden md:block absolute top-7 left-[15%] right-[15%] h-[1px] bg-[#bf9945]/40 z-0" 
-                aria-hidden="true" 
-              />
-              
-              {/* Connecting Gold Line for Mobile */}
-              <div 
-                className="md:hidden absolute top-7 bottom-7 left-7 w-[1px] bg-[#bf9945]/40 z-0" 
-                aria-hidden="true" 
-              />
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 relative z-10">
-                {stages.map((stage, idx) => (
-                  <div key={idx} className="flex flex-col items-start md:items-center text-left md:text-center pl-16 md:pl-0 relative">
-                    {/* Number Icon */}
-                    <div className="absolute md:relative left-0 md:left-auto top-0 md:top-auto shrink-0 size-14 rounded-full bg-[#02066f] border border-[#bf9945] flex items-center justify-center text-[#bf9945] font-semibold text-base mb-4 shadow-sm">
-                      {stage.number}
+          {/* Three-Stage Process Grid */}
+          <ScrollReveal variant="fade-blur" delay={0.1} className="mb-14 md:mb-18">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+              {stages.map((stage, idx) => (
+                <div 
+                  key={idx} 
+                  className="group relative bg-[#040a85]/70 backdrop-blur-md border border-[#bf9945]/20 hover:border-[#bf9945]/50 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#bf9945]/10 flex flex-col justify-between overflow-hidden"
+                >
+                  {/* Subtle hover gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#bf9945]/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                  
+                  <div>
+                    <div className="flex items-center justify-between mb-6">
+                      <span className="inline-flex items-center justify-center size-12 rounded-xl bg-[#bf9945]/10 border border-[#bf9945]/30 text-[#bf9945] font-bold text-lg tracking-wider group-hover:bg-[#bf9945] group-hover:text-[#02066f] transition-all duration-300">
+                        {stage.number}
+                      </span>
+                      <span className="text-xs font-semibold uppercase tracking-widest text-[#bf9945]/70 group-hover:text-[#bf9945] transition-colors flex items-center gap-1">
+                        <CheckCircle2 className="w-3 h-3 text-[#bf9945]/50 group-hover:text-[#bf9945]" />
+                        Step {idx + 1}
+                      </span>
                     </div>
-                    <h3 className="text-xl font-semibold text-[#f1ece4] mb-2">
+
+                    <h3 className="text-xl md:text-2xl font-semibold text-[#f1ece4] mb-3 group-hover:text-[#bf9945] transition-colors duration-200">
                       {stage.title}
                     </h3>
-                    <p className="text-sm text-[#f1ece4]/75 leading-relaxed max-w-xs">
+                    <p className="text-sm md:text-base text-[#f1ece4]/80 leading-relaxed">
                       {stage.copy}
                     </p>
                   </div>
-                ))}
-              </div>
+
+                  {/* Sleek bottom accent line */}
+                  <div className="w-0 group-hover:w-full h-0.5 bg-[#bf9945] transition-all duration-500 absolute bottom-0 left-0" />
+                </div>
+              ))}
             </div>
           </ScrollReveal>
 
-          {/* Guarantee Band */}
-          <ScrollReveal variant="fade-blur" delay={0.2} className="max-w-4xl mx-auto mb-12">
-            <div className="bg-[#050b82] border-t border-[#bf9945]/50 rounded-lg p-8 md:p-10 text-center shadow-lg">
-              <h3 className="text-xl md:text-2xl font-semibold text-[#f1ece4] mb-3">
+          {/* Guarantee / Promise Card */}
+          <ScrollReveal variant="fade-blur" delay={0.2} className="max-w-3xl mx-auto mb-12">
+            <div className="bg-gradient-to-r from-[#040a85]/90 via-[#060e9c]/90 to-[#040a85]/90 border border-[#bf9945]/35 rounded-2xl p-8 md:p-10 text-center shadow-xl relative overflow-hidden backdrop-blur-md group hover:border-[#bf9945]/60 transition-colors duration-300">
+              <div className="inline-flex items-center justify-center p-3 rounded-full bg-[#bf9945]/10 border border-[#bf9945]/30 mb-4 text-[#bf9945]">
+                <ShieldCheck className="w-6 h-6" />
+              </div>
+              <h3 className="text-xl md:text-2xl font-bold text-[#f1ece4] mb-3">
                 Our Promise
               </h3>
-              <p className="text-base text-[#f1ece4]/90 max-w-2xl mx-auto leading-relaxed mb-4">
-                If your home drops below the standard between scheduled visits we'll clean it at no additional cost
-              </p>
-              <p className="text-xs md:text-sm text-[#bf9945] font-medium">
-                
+              <p className="text-base md:text-lg text-[#f1ece4]/90 max-w-2xl mx-auto leading-relaxed">
+                If your home drops below the standard between scheduled visits we'll clean it at no additional cost.
               </p>
             </div>
           </ScrollReveal>
@@ -93,7 +102,7 @@ export default function InspectionSection() {
               href="https://app.youform.com/forms/conyhf2h"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#bf9945] text-[#02066f] font-semibold text-base px-8 py-4 rounded hover:bg-[#bf9945]/90 transition-colors group text-center"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#bf9945] text-[#02066f] font-semibold text-base px-8 py-4 rounded-xl hover:bg-[#d4ac54] transition-all duration-300 shadow-lg shadow-[#bf9945]/20 hover:shadow-xl hover:shadow-[#bf9945]/30 hover:scale-[1.02] group text-center"
             >
               <span>Get a complimentary exterior inspection</span>
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
